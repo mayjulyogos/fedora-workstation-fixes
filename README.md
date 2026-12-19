@@ -1,10 +1,12 @@
 # Fedora Workstation Fixes
+> A collection of real-world Fedora Workstation problems and the command-line solutions that fixed them.
+> This repository documents issues encountered while daily-driving Fedora Workstation, along with tested solutions and verification steps.
 
-A collection of real-world Fedora Workstation problems and the command-line solutions that fixed them.
-
-This repository documents issues encountered while daily-driving Fedora Workstation, along with tested solutions and verification steps.
+<br>
 
 ---
+
+<br>
 
 ## Quick Access
 
@@ -31,28 +33,28 @@ This repository documents issues encountered while daily-driving Fedora Workstat
 ### Audio
 * [Enable Volume Over-Amplification](docs/Volume-Over-Amplification.md)
 
+<br>
+
 ---
+
+<br>
 
 ## Repository Structure
+> See the `docs/` directory for detailed guides.
+> Each guide contains:
+> * Problem description
+> * Symptoms
+> * Solution
+> * Verification steps
+> * Troubleshooting information
 
-See the `docs/` directory for detailed guides.
-
-Each guide contains:
-
-* Problem description
-* Symptoms
-* Solution
-* Verification steps
-* Troubleshooting information
+<br>
 
 ---
 
+<br>
+
 ## Disclaimer
-
-Always review commands before running them.
-
-Some fixes may be hardware-specific, Fedora-version-specific, or NVIDIA-specific.
-
-Tested primarily on Fedora Workstation with GNOME and NVIDIA graphics.
+> Always review commands before running them. Some fixes may be hardware-specific, Fedora-version-specific, or NVIDIA-specific. Tested primarily on Fedora Workstation with GNOME and NVIDIA graphics.
 
 
