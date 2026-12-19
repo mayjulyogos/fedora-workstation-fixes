@@ -6,11 +6,17 @@
 
 <br>
 
+---
+
+<br>
+
 ## Warning
 
-Desktop users are generally safe applying these changes.
+> Desktop users are generally safe applying these changes. Servers or systems that depend on networking during boot may not boot.
 
-Servers or systems that depend on networking during boot may not be.
+<br>
+
+---
 
 <br>
 
@@ -41,30 +47,38 @@ systemd-analyze critical-chain
 
 <br>
 
+---
+
+<br>
+
 ## Explanation
 
 ### Disable Wait-Online Services
 
-Prevents Fedora from waiting for a network connection before completing boot.
+> Prevents Fedora from waiting for a network connection before completing boot.
+
+<br>
 
 ### Disable Plymouth Wait Service
 
-Reduces unnecessary delay during shutdown and startup.
+> Reduces unnecessary delay during shutdown and startup.
+
+<br>
 
 ### Disable Serial Port Initialization
-
+- Prevents initialization of unused serial devices.
 ```text
 8250.nr_uarts=0
 ```
 
-Prevents initialization of unused serial devices.
+<br>
+
+---
 
 <br>
 
 ## Verification
-
+- Compare boot times before and after applying the changes.
 ```bash
 systemd-analyze
 ```
-
-Compare boot times before and after applying the changes.
