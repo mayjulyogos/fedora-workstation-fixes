@@ -1,8 +1,16 @@
+# Restore fan control
+
+<br>
+
 ## Symptoms
 
 - CoolerControl no longer controls fans
 - Fan RPM reports zero
 - Fan curves stop working
+
+<br>
+
+---
 
 <br>
 
@@ -15,25 +23,30 @@ sudo pwmconfig
 
 <br>
 
+---
+
+<br>
+
 ## Explanation
 
-Reloads the Acer WMI kernel module.
+> Reloads the Acer WMI kernel module. This forces Fedora to reconnect to the laptop's embedded controller. Linux controls fans using PWM (Pulse Width Modulation).
 
-This forces Fedora to reconnect to the laptop's embedded controller.
+<br>
 
-Linux controls fans using PWM (Pulse Width Modulation).
+---
 
 <br>
 
 ## Verification
+> Open CoolerControl and confirm:
+> - Fan RPM is visible
+> - Fan curves work again
 
-Open CoolerControl and confirm:
+<br>
 
-- Fan RPM is visible
-- Fan curves work again
+---
 
 <br>
 
 ## Notes
-
-Primarily intended for Acer laptops using the acer_wmi module.
+> Primarily intended for Acer laptops using the acer_wmi module.
