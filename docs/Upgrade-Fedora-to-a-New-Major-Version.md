@@ -12,6 +12,10 @@ Upgrade Fedora Workstation to a newer release using Fedora's official offline up
 
 <br>
 
+---
+
+<br>
+
 ## Commands
 
 ```bash
@@ -24,45 +28,66 @@ sudo dnf system-upgrade reboot
 
 <br>
 
+---
+
+<br>
+
+## Post-Upgrade Cleanup (Optional)
+- Remove orphaned or obsolete packages
+```bash
+sudo dnf system-upgrade clean
+sudo dnf remove --duplicates
+sudo dnf autoremove
+```
+
+<br>
+
+- **Sync distribution packages** (optional, useful if any third-party repo lagged behind)
+```bash
+sudo dnf distro-sync
+```
+
+<br>
+
+---
+
+<br>
+
 ## Explanation
 
 ### Update Current System
-
+ - Updates all installed packages before performing the major upgrade.
 ```bash
 sudo dnf upgrade --refresh
 ```
 
-Updates all installed packages before performing the major upgrade.
-
-
+<br>
 
 ### Install Upgrade Plugin
-
+ - Provides Fedora's official release upgrade functionality.
 ```bash
 sudo dnf install dnf-plugin-system-upgrade
 ```
 
-Provides Fedora's official release upgrade functionality.
-
-
+<br>
 
 ### Download New Release Packages
-
+ - Downloads all required packages for the target Fedora release.
 ```bash
 sudo dnf system-upgrade download --releasever=44 --allowerasing
 ```
 
-Downloads all required packages for the target Fedora release.
-
-
+<br>
 
 ### Begin Upgrade
-
+ - Reboots into the upgrade environment and installs the new release.
 ```bash
 sudo dnf system-upgrade reboot
 ```
 
-Reboots into the upgrade environment and installs the new release.
+<br>
+
+---
 
 <br>
 
