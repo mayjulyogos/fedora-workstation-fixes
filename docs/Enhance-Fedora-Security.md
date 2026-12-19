@@ -4,6 +4,10 @@ Apply basic hardening to SSH and GRUB.
 
 <br>
 
+---
+
+<br>
+
 ## Commands
 
 ```bash
@@ -26,36 +30,38 @@ sudo grub2-setpassword #password: @#fedora linux#
 
 <br>
 
+---
+
+<br>
+
 ## Explanation
 
 ### Change SSH Port
-
+- Reduces automated SSH scanning.
 ```text
 Port 2222
 ```
 
-Reduces automated SSH scanning.
+<br>
 
 ### Disable Root Login
-
+- Prevents direct root access through SSH.
 ```text
 PermitRootLogin no
 ```
 
-Prevents direct root access through SSH.
+<br>
 
 ### Disable Password Authentication
-
+- Forces key-based authentication.
 ```text
 PasswordAuthentication no
 ```
 
-Forces key-based authentication.
+<br>
 
 ### Protect GRUB
-
+- Adds password protection to GRUB configuration changes.
 ```bash
 sudo grub2-setpassword
 ```
-
-Adds password protection to GRUB configuration changes.
